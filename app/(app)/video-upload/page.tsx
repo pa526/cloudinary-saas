@@ -37,7 +37,7 @@ const VideoUpload = () => {
       //check for 200 response
       if (response.status === 200) {
         alert("Video uploaded successfully!");
-        router.push("/dashboard");
+        router.push("/home");
       }
     } catch (error) {
       console.log(error);
