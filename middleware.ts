@@ -25,7 +25,7 @@ export default clerkMiddleware(async (auth, req) => {
     // not logged in
     if(!userId) {
         //If the user is not logged in and trying to access a protected route
-        if(!isPublicRoute(req) && !isPublicApiRoute(req)) {
+        if(!isPublicRoute(req) && !isPublicRoute(req)) {
             return NextResponse.redirect(new URL("/sign-in", req.url))
         }
 
