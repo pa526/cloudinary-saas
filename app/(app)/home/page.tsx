@@ -8,7 +8,7 @@ function Home() {
     const [loading, setLoading] = useState(true)
     const [error, setError] = useState<string | null>(null)
 
-    console.log(videos)
+    // console.log(videos)
 
     const fetchVideos = useCallback(async () => {
         try {
