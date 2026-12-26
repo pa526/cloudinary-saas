@@ -35,7 +35,7 @@ function Home() {
     link.href = url;
     link.setAttribute("download", `${title}.mp4`);
     link.setAttribute("target", "_blank");
-
+    link.download = `video.png`;
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
