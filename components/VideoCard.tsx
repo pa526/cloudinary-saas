@@ -31,13 +31,13 @@ const  VideoCard: React.FC<VideoCardProps> = ({video, onDownload}) => {
     }, [])
 
     const getFullVideoUrl = useCallback((publicId: string) => {
-        return getCldVideoUrl({
-            src: publicId,
-            width: 1920,
-            height: 1080,
-
-        })
-    }, [])
+      return getCldVideoUrl({
+        src: publicId,
+        width: 1920,
+        height: 1080,
+        rawTransformations: ["fl_attachment"],
+      });
+    }, []);
 
     const getPreviewVideoUrl = useCallback((publicId: string) => {
         return getCldVideoUrl({
